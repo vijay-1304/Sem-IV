@@ -1,0 +1,159 @@
+Java Programming Fundamentals
+1. JVM, JRE and JDK
+JVM (Java Virtual Machine)
+Java Virtual Machine is an abstract machine responsible for executing Java bytecode. It converts bytecode into machine-understandable instructions. JVM enables Java programs to run on different operating systems without modifying the source code.
+
+Functions of JVM:
+- Loads, verifies and executes Java bytecode.
+- Manages memory allocation and deallocation.
+- Performs automatic garbage collection.
+- Provides security during program execution.
+- Supports platform independence.
+JRE (Java Runtime Environment)
+Java Runtime Environment is a software environment that provides the necessary resources to execute Java applications. It consists of the JVM, Java class libraries and supporting runtime files.
+
+Components of JRE:
+- Java Virtual Machine (JVM)
+- Java class libraries
+- Runtime supporting files
+JRE is used to run Java programs but does not contain development tools such as the Java compiler.
+JDK (Java Development Kit)
+Java Development Kit is a software development toolkit used to develop, compile, debug and execute Java applications. It contains the Java runtime environment and various development tools.
+
+Components of JDK:
+- Java runtime environment
+- Java compiler (javac)
+- Java launcher (java)
+- Java debugger (jdb)
+- Documentation generator (javadoc)
+
+Relationship:
+- JDK = Java Runtime Environment + Development Tools
+- JRE = JVM + Java Libraries + Supporting Files
+
+Difference between JVM, JRE and JDK
+Parameter	       JVM	                    JRE	                        JDK
+Full form	Java Virtual Machine	Java Runtime Environment	Java Development Kit
+Purpose	     Executes bytecode	      Runs Java programs	    Develops and runs Java programs
+Compiler	  Not available	            Not available	        Available
+Development        No	                     No	                Yes
+tools	            
+Platform dependent	Yes	                     Yes	            Yes
+
+2. Working and Execution of a Java Program
+Java is a platform-independent programming language that follows the principle of Write Once, Run Anywhere (WORA). Java achieves platform independence by converting source code into an intermediate representation called bytecode.
+
+Steps involved in Java program execution:
+1. Writing source code: The programmer writes a Java program and saves it with the .java extension.
+2. Compilation: The Java compiler (javac) checks the source code for compilation errors and converts it into bytecode.
+3. Bytecode generation: The compiled bytecode is stored in a file with the .class extension.
+4. Class loading: The class loader of the JVM loads the generated class file into memory.
+5. Bytecode verification: The bytecode verifier checks the bytecode for validity and security.
+6. Execution: The JVM executes bytecode using an interpreter and Just-In-Time (JIT) compiler.
+7. Output: The program generates the required result.
+
+Execution flow:
+Java Source Code (.java)
+          |
+          v
+Java Compiler (javac)
+          |
+          v
+Java Bytecode (.class)
+          |
+          v
+Java Virtual Machine (JVM)
+          |
+          v
+Machine Instructions
+          |
+          v
+        Output
+
+
+Example:
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+
+
+Compilation:
+javac Hello.java
+
+
+Execution:
+java Hello
+
+
+Output:
+Hello World
+
+
+3. Structure of a Java Program
+A Java program consists of various sections that define the organization, functionality and execution of the program.
+
+General structure:
+// Documentation Section
+
+package mypackage;
+
+import java.util.Scanner;
+
+public class Demo {
+
+    int number = 10;
+
+    public static void main(String[] args) {
+        System.out.println("Hello Java");
+    }
+}
+
+
+Components of a Java program:
+1. Documentation section: Contains comments that describe the program, its purpose and functionality.
+2. Package declaration: Specifies the package to which the class belongs. Packages are used to organize related classes and interfaces.
+3. Import statements: Allow the program to access classes and interfaces from other packages.
+4. Class declaration: Defines a class using the class keyword. A class acts as a blueprint containing variables and methods.
+5. Variable declaration: Defines variables used to store and manipulate data.
+6. Main method: Acts as the conventional starting point of Java program execution.
+7. Executable statements: Contain instructions that perform calculations, operations and display output.
+8. User-defined methods: Contain reusable blocks of code designed to perform specific tasks.
+4. Explanation of public static void main(String[] args)
+The main method is the conventional entry point of a standalone Java application. When a Java application is launched, execution begins from the main method.
+
+Syntax:
+public static void main(String[] args)
+
+
+public
+public is an access modifier that allows the main method to be accessed from outside its class. It makes the method accessible to the Java launching mechanism.
+static
+The static keyword indicates that the method belongs to the class rather than an object. Therefore, the main method can be called without creating an instance of the class.
+void
+The void keyword represents the return type of the main method. It indicates that the method does not return any value.
+main
+main is the conventional method name that acts as the starting point of Java program execution.
+String[]
+String[] represents an array of strings. It is used to receive command-line arguments passed during program execution.
+args
+args is the variable name of the string array that stores command-line arguments. It can be replaced with any valid Java identifier because it is not a reserved keyword.
+
+Example:
+public class Demo {
+    public static void main(String[] args) {
+        System.out.println(args[0]);
+    }
+}
+
+
+Execution:
+java Demo Hello
+
+
+Output:
+Hello
+
+
+Conclusion: The public static void main(String[] args) method provides a standardized entry point for a Java application and allows it to begin execution without creating an object of the class.
